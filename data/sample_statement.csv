@@ -1,0 +1,50 @@
+Date,Description,Amount,Balance
+2024-01-01,Opening Balance,0.00,50000.00
+2024-01-05,Salary - ABC Corp,5000.00,55000.00
+2024-01-06,ATM Withdrawal,-500.00,54500.00
+2024-01-07,Amazon Shopping,-150.00,54350.00
+2024-01-08,Grocery Store - Walmart,-200.00,54150.00
+2024-01-10,Electricity Bill Payment,-80.00,54070.00
+2024-01-12,Starbucks Coffee,-15.00,54055.00
+2024-01-15,Rent Payment,-1200.00,52855.00
+2024-01-18,Freelance Invoice Payment,800.00,53655.00
+2024-01-20,Netflix Subscription,-12.99,53642.01
+2024-01-22,Shell Gas Station,-45.00,53597.01
+2024-01-25,Restaurant - Pizza Hut,-35.00,53562.01
+2024-01-28,Health Insurance Premium,-150.00,53412.01
+2024-01-30,Uber Ride,-18.00,53394.01
+2024-02-01,Mobile Bill - Verizon,-50.00,53344.01
+2024-02-05,Salary - ABC Corp,5000.00,58344.01
+2024-02-07,Grocery Store - Target,-180.00,58164.01
+2024-02-10,Internet Bill Payment,-60.00,58104.01
+2024-02-12,Coffee Shop,-8.00,58096.01
+2024-02-15,Rent Payment,-1200.00,56896.01
+2024-02-18,Stock Dividend Payment,120.00,57016.01
+2024-02-20,Amazon Prime Subscription,-14.99,57001.02
+2024-02-22,Gas Station - BP,-50.00,56951.02
+2024-02-25,Doctor Visit - Healthcare,-100.00,56851.02
+2024-02-28,Movie Theater Tickets,-30.00,56821.02
+2024-03-01,Spotify Subscription,-9.99,56811.03
+2024-03-05,Salary - ABC Corp,5000.00,61811.03
+2024-03-07,Supermarket Shopping,-220.00,61591.03
+2024-03-10,Water Bill Payment,-30.00,61561.03
+2024-03-12,Restaurant - McDonald's,-12.00,61549.03
+2024-03-15,Rent Payment,-1200.00,60349.03
+2024-03-18,Consulting Fee Payment,1200.00,61549.03
+2024-03-20,Car Insurance Premium,-200.00,61349.03
+2024-03-22,Parking Fee,-10.00,61339.03
+2024-03-25,Pharmacy - Medication,-45.00,61294.03
+2024-03-28,Flight Booking - Airline,-350.00,60944.03
+2024-03-30,Hotel Reservation,-180.00,60764.03
+2024-04-01,Credit Card Payment,-500.00,60264.03
+2024-04-05,Salary - ABC Corp,5000.00,65264.03
+2024-04-07,Grocery Store - Whole Foods,-195.00,65069.03
+2024-04-10,Electricity Bill Payment,-85.00,64984.03
+2024-04-12,Uber Eats Food Delivery,-28.00,64956.03
+2024-04-15,Rent Payment,-1200.00,63756.03
+2024-04-18,Freelance Project Payment,950.00,64706.03
+2024-04-20,Gym Membership Fee,-40.00,64666.03
+2024-04-22,Gas Station - Chevron,-48.00,64618.03
+2024-04-25,Amazon Shopping - Electronics,-280.00,64338.03
+2024-04-28,Tax Refund,450.00,64788.03
+2024-04-30,Office Supplies - Staples,-65.00,64723.03
